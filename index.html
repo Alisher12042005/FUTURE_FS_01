@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mohd Alisher Hussain – Full Stack Developer & Cloud Engineer Portfolio" />
+  <meta name="keywords" content="Mohd Alisher Hussain, Full Stack Developer, AWS, Cloud, SRM, portfolio, internship" />
+  <meta name="author" content="Mohd Alisher Hussain" />
+  <title>Mohd Alisher Hussain | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- STARFIELD CANVAS -->
+  <canvas id="starfield"></canvas>
+
+  <!-- FLOATING PARTICLES -->
+  <div id="particles"></div>
+
+  <!-- ═══════════════ NAV ═══════════════ -->
+  <nav id="navbar">
+    <div class="nav-logo">MAH<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="hero">
+    <div class="hero-inner">
+      <div class="hero-badge">✦ Open to Opportunities</div>
+      <h1 class="hero-name">
+        MOHD<br><span class="gradient-text">ALISHER</span><br>HUSSAIN
+      </h1>
+      <p class="hero-role">
+        Full Stack Developer &nbsp;·&nbsp; Cloud Engineer &nbsp;·&nbsp; AWS Enthusiast
+      </p>
+      <p class="hero-desc">
+        Building scalable cloud-native systems and performant web experiences.
+        Currently pursuing B.Tech in CS (Data Science) at SRM, Ghaziabad.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Let's Connect</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about">
+    <div class="section-header reveal">
+      <span class="section-label">01 — Who Am I</span>
+      <h2 class="section-title">About Me</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-avatar-wrap reveal">
+        <div class="about-avatar">MAH</div>
+        <div class="floating-badge badge-1">☁️ AWS Certified</div>
+        <div class="floating-badge badge-2">⚙️ Serverless</div>
+        <div class="floating-badge badge-3">📄 IEEE Published</div>
+      </div>
+      <div class="about-text reveal">
+        <h3>Lifting Ideas Off the Ground</h3>
+        <p>
+          I'm a B.Tech (CS – Data Science) student at SRM Institute of Science and Technology, Ghaziabad, 
+          maintaining a strong CGPA of 8.35. I'm passionate about building robust, scalable cloud-native solutions 
+          and clean frontend experiences that actually work.
+        </p>
+        <p>
+          From architecting serverless AWS systems to publishing IEEE research — I combine engineering rigour with 
+          creative thinking. I recently completed a Full Stack Internship at Infivio Tech Solutions where I shipped 
+          real production features.
+        </p>
+        <div class="stats-row">
+          <div class="stat">
+            <div class="stat-num" data-count="5">0</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="835" data-suffix="/10">0</div>
+            <div class="stat-label">CGPA (×100)</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="1">0</div>
+            <div class="stat-label">IEEE Paper</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num" data-count="4">0</div>
+            <div class="stat-label">Certifications</div>
+          </div>
+        </div>
+        <div class="about-contact-info">
+          <a href="mailto:alisherhussain09@gmail.com" class="contact-chip">✉ alisherhussain09@gmail.com</a>
+          <a href="tel:+916239846865" class="contact-chip">📞 +91-6239846865</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <span class="section-label">02 — What I Know</span>
+      <h2 class="section-title">Skills & Tech</h2>
+    </div>
+    <div class="skills-categories reveal">
+      <!-- Programming -->
+      <div class="skill-group">
+        <div class="skill-group-title">Programming</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">Java</span>
+          <span class="skill-tag">C++</span>
+          <span class="skill-tag">SQL</span>
+        </div>
+      </div>
+      <!-- Cloud & DevOps -->
+      <div class="skill-group">
+        <div class="skill-group-title">Cloud & DevOps</div>
+        <div class="skill-tags">
+          <span class="skill-tag highlight">Amazon Web Services</span>
+          <span class="skill-tag highlight">Serverless Architecture</span>
+          <span class="skill-tag">Cloud Infrastructure</span>
+          <span class="skill-tag">Event-Driven Systems</span>
+        </div>
+      </div>
+      <!-- AWS Services -->
+      <div class="skill-group">
+        <div class="skill-group-title">AWS Services</div>
+        <div class="skill-tags">
+          <span class="skill-tag aws">EC2</span>
+          <span class="skill-tag aws">Lambda</span>
+          <span class="skill-tag aws">API Gateway</span>
+          <span class="skill-tag aws">DynamoDB</span>
+          <span class="skill-tag aws">Cognito</span>
+          <span class="skill-tag aws">CloudWatch</span>
+          <span class="skill-tag aws">SNS</span>
+          <span class="skill-tag aws">Amplify</span>
+        </div>
+      </div>
+      <!-- Web Dev -->
+      <div class="skill-group">
+        <div class="skill-group-title">Web Development</div>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+          <span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">REST APIs</span>
+        </div>
+      </div>
+      <!-- Tools -->
+      <div class="skill-group">
+        <div class="skill-group-title">Tools</div>
+        <div class="skill-tags">
+          <span class="skill-tag">Git</span>
+          <span class="skill-tag">Linux</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skill bars for key areas -->
+    <div class="skill-bars reveal">
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>AWS / Cloud</span><span>90%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="90"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Python</span><span>82%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="82"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Web Dev (HTML/CSS/JS)</span><span>85%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Serverless / Microservices</span><span>80%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="80"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="skill-bar-label"><span>Java / C++ / SQL</span><span>72%</span></div>
+        <div class="skill-bar-track"><div class="skill-bar-fill" data-width="72"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <span class="section-label">03 — What I've Built</span>
+      <h2 class="section-title">Projects</h2>
+    </div>
+    <div class="projects-grid">
+
+      <!-- Project 1 -->
+      <div class="project-card reveal">
+        <div class="project-thumb thumb-1">
+          <span class="thumb-icon">🚗</span>
+          <div class="thumb-overlay">View Details →</div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="ptag">AWS Lambda</span>
+            <span class="ptag">API Gateway</span>
+            <span class="ptag">DynamoDB</span>
+            <span class="ptag">Cognito</span>
+          </div>
+          <h3 class="project-name">AWS Wild Rydes — Serverless</h3>
+          <p class="project-desc">
+            Distributed serverless system supporting 500+ concurrent users with sub-second latency. 
+            Python-based Lambda functions achieving 99.9% uptime. OAuth-based auth with IAM security policies 
+            and scalable RESTful API architecture.
+          </p>
+          <div class="project-highlights">
+            <span class="highlight-chip">500+ concurrent users</span>
+            <span class="highlight-chip">99.9% uptime</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/alisherhussain09" class="plink" target="_blank">GitHub ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card reveal" style="transition-delay:0.15s">
+        <div class="project-thumb thumb-2">
+          <span class="thumb-icon">🔔</span>
+          <div class="thumb-overlay">View Details →</div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="ptag">EC2</span>
+            <span class="ptag">CloudWatch</span>
+            <span class="ptag">Lambda</span>
+            <span class="ptag">SNS</span>
+          </div>
+          <h3 class="project-name">Smart On-Call Alerting System</h3>
+          <p class="project-desc">
+            Automated cloud monitoring & incident alerting system. Event-driven alert pipelines with Lambda 
+            functions triggered by CloudWatch thresholds. Reduced false alerts by 45% through severity-based 
+            filtering. Real-time notifications within 30 seconds via SNS.
+          </p>
+          <div class="project-highlights">
+            <span class="highlight-chip">-45% false alerts</span>
+            <span class="highlight-chip">30s notification</span>
+            <span class="highlight-chip">100% delivery reliability</span>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/alisherhussain09" class="plink" target="_blank">GitHub ↗</a>
+          </div>
+          <div class="project-date">Dec 2025</div>
+        </div>
+      </div>
+
+      <!-- Project 3: IEEE Bus Tracking -->
+      <div class="project-card reveal" style="transition-delay:0.3s">
+        <div class="project-thumb thumb-3">
+          <span class="thumb-icon">🚌</span>
+          <div class="thumb-overlay">Read Paper →</div>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="ptag">GPS</span>
+            <span class="ptag">Kalman Filter</span>
+            <span class="ptag">Google Maps API</span>
+          </div>
+          <h3 class="project-name">Real-Time College Bus Tracking</h3>
+          <p class="project-desc">
+            IEEE published research paper on real-time bus tracking using GPS and Kalman filtering. 
+            Integrated Google Maps API for live vehicle tracking and ETA predictions. Proposed dynamic 
+            route optimization and delay notification for public transport efficiency.
+          </p>
+          <div class="project-highlights">
+            <span class="highlight-chip ieee">📄 IEEE Published</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="plink">IEEE Paper ↗</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ EXPERIENCE + EDUCATION ═══════════════ -->
+  <section id="experience">
+    <div class="section-header reveal">
+      <span class="section-label">04 — My Journey</span>
+      <h2 class="section-title">Experience & Education</h2>
+    </div>
+    <div class="timeline-wrap">
+      <div class="timeline">
+
+        <!-- Internship -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot dot-work"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <div class="tl-date">Dec 2025 – Jan 2026</div>
+                <h3 class="tl-role">Full Stack Intern</h3>
+                <div class="tl-org">Infivio Tech Solutions</div>
+              </div>
+              <span class="tl-badge">Internship</span>
+            </div>
+            <ul class="tl-bullets">
+              <li>Developed 5+ responsive UI components using HTML, CSS, JavaScript — improved cross-browser compatibility.</li>
+              <li>Integrated frontend apps with RESTful APIs on cloud-native infrastructure for secure client-server communication.</li>
+              <li>Assisted in deployment of backend microservices on scalable cloud environments.</li>
+              <li>Reduced page load time by <strong>20%</strong> via asset compression and efficient DOM rendering.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- SRM -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot dot-edu"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <div class="tl-date">Expected 2027</div>
+                <h3 class="tl-role">B.Tech – Computer Science & Engineering (Data Science)</h3>
+                <div class="tl-org">SRM Institute of Science and Technology, Ghaziabad</div>
+              </div>
+              <span class="tl-badge edu">Education</span>
+            </div>
+            <p class="tl-desc">CGPA: <strong>8.35 / 10</strong></p>
+          </div>
+        </div>
+
+        <!-- Class XII -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot dot-edu"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <div class="tl-date">2023</div>
+                <h3 class="tl-role">Class XII – PCM (CBSE)</h3>
+                <div class="tl-org">Kendriya Vidyalaya, Suranussi</div>
+              </div>
+              <span class="tl-badge edu">Education</span>
+            </div>
+            <p class="tl-desc">Score: <strong>67.8%</strong></p>
+          </div>
+        </div>
+
+        <!-- Class X -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot dot-edu"></div>
+          <div class="timeline-content">
+            <div class="tl-header">
+              <div>
+                <div class="tl-date">2021</div>
+                <h3 class="tl-role">Class X (CBSE)</h3>
+                <div class="tl-org">Kendriya Vidyalaya, Kamla Nehru Nagar, Ghaziabad</div>
+              </div>
+              <span class="tl-badge edu">Education</span>
+            </div>
+            <p class="tl-desc">Score: <strong>90.4%</strong></p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Certifications -->
+    <div class="section-header reveal" style="margin-top:5rem">
+      <span class="section-label">Credentials</span>
+      <h2 class="section-title" style="font-size:2rem">Certifications</h2>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal">
+        <div class="cert-icon">☁️</div>
+        <div class="cert-name">AWS Educate – Introduction to Cloud 101</div>
+        <div class="cert-issuer">Amazon Web Services</div>
+        <span class="cert-badge">Open Badge</span>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:0.1s">
+        <div class="cert-icon">🌐</div>
+        <div class="cert-name">AWS Educate – Getting Started with Networking</div>
+        <div class="cert-issuer">Amazon Web Services</div>
+        <span class="cert-badge">Open Badge</span>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:0.2s">
+        <div class="cert-icon">🤖</div>
+        <div class="cert-name">AWS Educate – Introduction to Generative AI</div>
+        <div class="cert-issuer">Amazon Web Services</div>
+        <span class="cert-badge">Open Badge</span>
+      </div>
+      <div class="cert-card reveal" style="transition-delay:0.3s">
+        <div class="cert-icon">🏗️</div>
+        <div class="cert-name">Solutions Architecture Job Simulation</div>
+        <div class="cert-issuer">Forage</div>
+        <span class="cert-badge">Open Badge</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact">
+    <div class="section-header reveal">
+      <span class="section-label">05 — Let's Talk</span>
+      <h2 class="section-title">Get In Touch</h2>
+    </div>
+    <div class="contact-wrap">
+      <div class="contact-card reveal">
+        <p class="contact-p">
+          I'm actively looking for internship and full-time opportunities in cloud engineering and full stack development.
+          Whether it's a project, collaboration, or just a conversation — I'm all in.
+        </p>
+
+        <div class="contact-info-row">
+          <a href="mailto:alisherhussain09@gmail.com" class="info-chip">✉ alisherhussain09@gmail.com</a>
+          <a href="tel:+916239846865" class="info-chip">📞 +91-6239846865</a>
+          <a href="https://linkedin.com/in/alisherhussain09" target="_blank" class="info-chip">🔗 LinkedIn</a>
+        </div>
+
+        <div class="form-divider">Or send a message directly</div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" placeholder="Your name" />
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" placeholder="your@email.com" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="fsubject">Subject</label>
+          <input type="text" id="fsubject" placeholder="Internship Opportunity / Collaboration..." />
+        </div>
+        <div class="form-group">
+          <label for="fmsg">Message</label>
+          <textarea id="fmsg" placeholder="Hi Alisher, I'd love to connect about..."></textarea>
+        </div>
+        <button class="btn btn-primary" style="width:100%;padding:1rem 0;font-size:1rem" onclick="handleForm()">
+          Launch Message 🚀
+        </button>
+        <div id="form-msg"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>
+      Designed & built by <strong>Mohd Alisher Hussain</strong> &nbsp;·&nbsp; 
+      SRM Institute of Science and Technology &nbsp;·&nbsp; 2025
+    </p>
+    <p style="margin-top:0.4rem; font-size:0.78rem">
+      <a href="mailto:alisherhussain09@gmail.com" style="color:var(--accent2);text-decoration:none">alisherhussain09@gmail.com</a>
+      &nbsp;·&nbsp;
+      <a href="tel:+916239846865" style="color:var(--muted);text-decoration:none">+91-6239846865</a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
